@@ -131,6 +131,7 @@ public. Delete this comment/endcomment pair to show it again.
 
 **Journal Reviewer**
 - Pattern Recognition
+- IEEE Journal of Biomedical and Health Informatics (JBHI)
 - Brain Informatics
 - Frontiers in Radiology
 
